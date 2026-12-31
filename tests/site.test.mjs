@@ -17,6 +17,9 @@ const ALLOWED_HOSTS = ['github.com', 'dmarquez-dev.github.io'];
 
 const REPOS = ['dungeon-master', 'orcastrate', 'dm-auth'];
 
+// Projects whose repository is private link to their own Pages site instead of their source.
+const SITES = ['mind-full'];
+
 /** Returns true when the character at `index` sits inside a `try { ... }` block. */
 function isInsideTry(source, index) {
   let depth = 0;
@@ -67,15 +70,19 @@ test('every project card is complete', () => {
       ['name', /<h3 class="project__name">[^<]+</],
       ['status badge', /<span class="badge">[^<]+</],
       ['summary', /<p class="project__summary">[^<]+/],
-      ['source link', /<a class="link" href="https:\/\/github\.com\/dmarquez-dev\/[^"]+"/],
+      ['source or site link', /<a class="link" href="https:\/\/(github\.com\/dmarquez-dev|dmarquez-dev\.github\.io)\/[^"]+"/],
     ]) assert.match(card, re, `${name}: missing ${part}`);
   }
 });
 
-test('each card links to its repo', () => {
+test('each card links to its repo or its site', () => {
   const html = read('index.html');
   for (const repo of REPOS) {
     assert.ok(html.includes(`https://github.com/dmarquez-dev/${repo}"`), `missing link to ${repo}`);
+  }
+  for (const site of SITES) {
+    assert.ok(html.includes(`https://dmarquez-dev.github.io/${site}/"`), `missing link to the ${site} site`);
+    assert.ok(!html.includes(`https://github.com/dmarquez-dev/${site}"`), `${site} is private: link its site, not its repo`);
   }
 });
 
