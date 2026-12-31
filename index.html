@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>David Marquez — Software Engineer</title>
-  <meta name="description" content="David Marquez, software engineer. Full-stack developer working primarily in .NET, TypeScript and Azure. Projects: Dungeon Master, Orcastrate and DM Auth.">
+  <meta name="description" content="David Marquez, software engineer. Full-stack developer working primarily in .NET, TypeScript and Azure. Projects: Dungeon Master, Orcastrate, DM Auth and mind:full.">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://dmarquez-dev.github.io/">
 
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="David Marquez">
   <meta property="og:url" content="https://dmarquez-dev.github.io/">
   <meta property="og:title" content="David Marquez — Software Engineer">
-  <meta property="og:description" content="Full-stack developer working primarily in .NET, TypeScript and Azure. Projects: Dungeon Master, Orcastrate and DM Auth.">
+  <meta property="og:description" content="Full-stack developer working primarily in .NET, TypeScript and Azure. Projects: Dungeon Master, Orcastrate, DM Auth and mind:full.">
   <meta property="og:image" content="https://dmarquez-dev.github.io/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -186,6 +186,43 @@
             </div>
           </article>
 
+          <!-- The repository is private, so this card links to the app's own Pages site.
+               Add the App Store link to .project__links once the app is live. -->
+          <article class="project project--mind" data-reveal>
+            <div class="project__media">
+              <svg class="project__pattern" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect x="24" y="30" width="190" height="36" rx="10" fill="none" stroke="currentColor" stroke-width="3"/>
+                <rect x="24" y="82" width="190" height="36" rx="10" fill="none" stroke="currentColor" stroke-width="3" opacity=".7"/>
+                <rect x="24" y="134" width="190" height="36" rx="10" fill="none" stroke="currentColor" stroke-width="3" opacity=".45"/>
+                <circle cx="46" cy="48" r="8" fill="none" stroke="currentColor" stroke-width="3"/>
+                <circle cx="46" cy="100" r="8" fill="none" stroke="currentColor" stroke-width="3" opacity=".7"/>
+                <circle cx="46" cy="152" r="8" fill="none" stroke="currentColor" stroke-width="3" opacity=".45"/>
+                <path d="M66 48h120M66 100h96M66 152h108" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="262" cy="100" r="40" fill="none" stroke="currentColor" stroke-width="3"/>
+                <path d="M262 100V74M262 100l18 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <div class="project__overlay">
+                <h3 class="project__name">mind:full</h3>
+                <span class="badge">iPhone app, coming to the App Store</span>
+              </div>
+            </div>
+            <div class="project__body">
+              <p class="project__summary">An iPhone reminders app where a reminder stays open until you mark it done, and you snooze it for as long as you need.</p>
+              <ul class="project__highlights">
+                <li>Private by design: no account, no server and no network code, a rule the test suite enforces</li>
+                <li>Alerts are notifications scheduled on the device, kept in sync with reminders stored in SQLite</li>
+                <li>Over 1,100 tests, with VoiceOver, large text and light and dark mode checked</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>TypeScript</li><li>React Native</li><li>Expo</li><li>Expo Router</li><li>SQLite</li><li>Jest</li>
+              </ul>
+              <div class="project__links">
+                <a class="link" href="https://dmarquez-dev.github.io/mind-full/" target="_blank" rel="noopener noreferrer">Support<span class="visually-hidden"> for mind:full</span></a>
+                <a class="link" href="https://dmarquez-dev.github.io/mind-full/privacy.html" target="_blank" rel="noopener noreferrer">Privacy policy<span class="visually-hidden"> for mind:full</span></a>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
@@ -197,9 +234,9 @@
           <div><dt>Languages</dt><dd>C#, TypeScript, SQL</dd></div>
           <div><dt>Backend</dt><dd>ASP.NET Core, EF Core, MediatR, OAuth 2.0 / OIDC, SQL Server</dd></div>
           <div><dt>Cloud</dt><dd>Azure: Key Vault, Azure SQL Database</dd></div>
-          <div><dt>Desktop &amp; frontend</dt><dd>.NET MAUI, Electron, React, Vite, Tailwind CSS</dd></div>
+          <div><dt>Desktop, mobile &amp; frontend</dt><dd>.NET MAUI, Electron, React Native, Expo, React, Vite, Tailwind CSS</dd></div>
           <div><dt>Practices</dt><dd>Clean Architecture, CQRS, domain-driven design, test-driven development, architecture decision records</dd></div>
-          <div><dt>Testing</dt><dd>xUnit, FluentAssertions, NSubstitute, Vitest, Appium</dd></div>
+          <div><dt>Testing</dt><dd>xUnit, FluentAssertions, NSubstitute, Vitest, Jest, React Native Testing Library, Appium</dd></div>
         </dl>
       </div>
     </section>

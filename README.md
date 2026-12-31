@@ -15,6 +15,8 @@ Plain HTML, CSS and a little JavaScript. There is no build step: what's in the r
 
 1. In `index.html`, copy one `<article class="project ...">` block inside `.project-grid` and edit its content.
    Every card needs a name, a status badge, a summary and a source link; `npm test` checks this.
+   A project whose repository is private links to its own Pages site (`https://dmarquez-dev.github.io/<repo>/`)
+   instead of its source, and is listed in `SITES` in `tests/site.test.mjs`.
 2. Give it a colour: add a `project--<name>` modifier and set `--hue` (panel, must keep white text at 4.5:1)
    and `--line` (motif) for it in `styles.css`, next to `.project--dungeon`.
 3. Swap the inline SVG pattern for one that suits the project, or add a screenshot inside `.project__media`,

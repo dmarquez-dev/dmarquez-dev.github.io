@@ -28,11 +28,13 @@
   --dungeon: #93600f;
   --orca: #1c6e8c;
   --auth: #5b3fc4;
+  --mind: #0e6a61;
 
   /* Motif hues: the same families, tuned for drawing on the page. */
   --dungeon-line: #b7791f;
   --orca-line: #1c6e8c;
   --auth-line: #6a4bd1;
+  --mind-line: #0e6a61;
 
   --font: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
   --ease: cubic-bezier(.2, .7, .2, 1);
@@ -57,6 +59,7 @@
     --dungeon-line: #e0a54a;
     --orca-line: #4fb3d4;
     --auth-line: #9c86f0;
+    --mind-line: #6fd1c4;
   }
 }
 
@@ -71,6 +74,7 @@
   --dungeon-line: #e0a54a;
   --orca-line: #4fb3d4;
   --auth-line: #9c86f0;
+  --mind-line: #6fd1c4;
 }
 
 /* ==========================================================================
@@ -303,6 +307,7 @@ a { color: inherit; }
 .project--dungeon { --hue: var(--dungeon); --line: var(--dungeon-line); }
 .project--orca    { --hue: var(--orca);    --line: var(--orca-line); }
 .project--auth    { --hue: var(--auth);    --line: var(--auth-line); }
+.project--mind    { --hue: var(--mind);    --line: var(--mind-line); }
 
 .project:hover,
 .project:focus-within {
