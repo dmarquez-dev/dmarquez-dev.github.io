@@ -15,10 +15,10 @@ const read = (file) => {
 
 const ALLOWED_HOSTS = ['github.com', 'dmarquez-dev.github.io'];
 
-const REPOS = ['dungeon-master', 'orcastrate', 'dm-auth'];
+const REPOS = ['orcastrate', 'dm-auth'];
 
 // Projects whose repository is private link to their own Pages site instead of their source.
-const SITES = ['mind-full'];
+const SITES = ['mind-full', 'dungeon-master'];
 
 /** Returns true when the character at `index` sits inside a `try { ... }` block. */
 function isInsideTry(source, index) {
